@@ -1,0 +1,27 @@
+{
+  "sessionId": "7444a4a5-78da-48b6-80ac-33e170bf52fb",
+  "date": "2026-06-29",
+  "startedAt": "2026-06-29T08:25:51.895Z",
+  "actions": [
+    {
+      "timestamp": "2026-06-29T08:25:51.895Z",
+      "phase": "PreToolUse",
+      "tool": "Bash",
+      "input": {
+        "command": "claude --continue 2>&1 | head -50",
+        "description": "Check claude --continue output"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T08:26:02.596Z",
+      "phase": "PostToolUse",
+      "tool": "Bash",
+      "input": {
+        "command": "claude --continue 2>&1 | head -50",
+        "description": "Check claude --continue output"
+      },
+      "output": "[object Object]"
+    }
+  ],
+  "updatedAt": "2026-06-29T08:26:02.596Z"
+}

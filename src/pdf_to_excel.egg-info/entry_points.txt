@@ -1,0 +1,2 @@
+[console_scripts]
+pdf-to-excel = pdf_to_excel.__main__:main

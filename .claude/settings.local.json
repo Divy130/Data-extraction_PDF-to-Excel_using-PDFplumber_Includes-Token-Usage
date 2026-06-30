@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Move-Item \"c:\\\\Users\\\\divya.v\\\\OneDrive - zucisystems.com\\\\Desktop\\\\Claude_Learning\\\\pdf-to-excel\\\\input\\\\Archive\\\\PDFS_2025ProxyStatement_BMK.pdf\" \"c:\\\\Users\\\\divya.v\\\\OneDrive - zucisystems.com\\\\Desktop\\\\Claude_Learning\\\\pdf-to-excel\\\\input\\\\PDFS_2025ProxyStatement_BMK.pdf\")",
+      "PowerShell(Copy-Item \"c:\\\\Users\\\\divya.v\\\\OneDrive - zucisystems.com\\\\Desktop\\\\Claude_Learning\\\\pdf-to-excel\\\\input\\\\my_test_report.pdf\" \"c:\\\\Users\\\\divya.v\\\\OneDrive - zucisystems.com\\\\Desktop\\\\Claude_Learning\\\\pdf-to-excel\\\\tests\\\\fixtures\\\\my_test_report.pdf\")"
+    ]
+  }
+}

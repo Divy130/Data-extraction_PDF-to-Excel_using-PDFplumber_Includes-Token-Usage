@@ -1,0 +1,66 @@
+[
+  {
+    "timestamp": "2026-06-30T05:58:57",
+    "pdf_name": "archive_2025-annual-financial_report_en_Archive.pdf",
+    "mode": "new",
+    "pages_read": 70,
+    "rows_extracted": 312,
+    "estimated_tokens": 157708
+  },
+  {
+    "timestamp": "2026-06-30T06:08:08",
+    "pdf_name": "PDF Solutions 2024 Annual Report.pdf",
+    "mode": "new",
+    "pages_read": 104,
+    "rows_extracted": 249,
+    "estimated_tokens": 13916
+  },
+  {
+    "timestamp": "2026-06-30T06:16:10",
+    "pdf_name": "archive_2023-annual-financial_report_en_Archive.pdf",
+    "mode": "known",
+    "pages_read": 66,
+    "rows_extracted": 285,
+    "estimated_tokens": 149188
+  },
+  {
+    "timestamp": "2026-06-30T06:27:37",
+    "pdf_name": "archive_2022-annual-financial_report_en.pdf",
+    "mode": "known",
+    "pages_read": 74,
+    "rows_extracted": 312,
+    "estimated_tokens": 169450
+  },
+  {
+    "timestamp": "2026-06-30T10:41:10",
+    "pdf_name": "2025-annual-financial_report_en.pdf",
+    "mode": "known",
+    "pages_read": 70,
+    "rows_extracted": 487,
+    "estimated_tokens": 157915
+  },
+  {
+    "timestamp": "2026-06-30T10:45:49",
+    "pdf_name": "2024 Annual Report.pdf",
+    "mode": "known",
+    "pages_read": 92,
+    "rows_extracted": 221,
+    "estimated_tokens": 269225
+  },
+  {
+    "timestamp": "2026-06-30T11:09:38",
+    "pdf_name": "II_2025-annual-financial_report_en.pdf",
+    "mode": "known",
+    "pages_read": 70,
+    "rows_extracted": 387,
+    "estimated_tokens": 3000
+  },
+  {
+    "timestamp": "2026-06-30T11:19:23",
+    "pdf_name": "II_2024 Annual Report_Archive.pdf",
+    "mode": "known",
+    "pages_read": 104,
+    "rows_extracted": 206,
+    "estimated_tokens": 8000
+  }
+]

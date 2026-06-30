@@ -1,0 +1,50 @@
+{
+  "source_format": "Global Fund Annual Financial Report",
+  "template_name": "global_fund_annual_financial_report",
+  "fingerprint": {
+    "title": "The Global Fund Annual Financial Report",
+    "key_headings": [
+      "Overview Financial Results",
+      "Statement of Internal Control",
+      "2025 Financial Performance",
+      "Annual Financial Statements",
+      "Statement of Pledges and Contributions"
+    ],
+    "first_table_columns": ["Statement of activity", "2025", "2024", "2023", "Total"]
+  },
+  "pages": [7, 21, 22, 23, 25, 26, 28, 36, 37, 38, 39, 44, 46, 48, 49, 51, 52, 53, 54, 56, 57, 58, 62, 63, 64, 65, 66, 67, 68, 69, 70],
+  "skip_prefixes": ["Annual Financial Report", "The Global Fund/", "USD millions", "In thousands", "All amounts in USD million"],
+  "sheets": [
+    {"name": "Overview Financial Results", "page": 7, "columns": ["Label", "2025", "2024", "2023", "Total"]},
+    {"name": "Statement of Income", "page": 36, "columns": ["Label", "Notes", "2025", "2024"]},
+    {"name": "Statement of Financial Position", "page": 37, "columns": ["Label", "Notes", "2025", "2024"]},
+    {"name": "Statement of Cash Flows", "page": 38, "columns": ["Label", "Notes", "2025", "2024"]},
+    {"name": "Statement of Changes in Funds", "page": 39, "columns": ["Label", "Foundation capital", "Temporarily restricted funds", "Unrestricted funds", "Remeasurements of defined benefit liability", "Total"]},
+    {"name": "Operating Expenses Budget", "page": 23, "columns": ["Label", "FY 2025 Actuals", "FY 2025 Revised Budget", "Var abs", "Var %"]},
+    {"name": "Pledges and Contributions", "pages": [25, 26], "columns": ["Donors", "Currency", "2023-2025 Total Pledges", "2023-2025 Total Contributions received", "2026-2028 Total Pledges", "2026-2028 Total Contributions received"]},
+    {"name": "Grant Expenditure", "page": 48, "columns": ["Label", "2025", "2024"]},
+    {"name": "Grants Payable", "page": 49, "columns": ["Label", "2025", "2024"]},
+    {"name": "Contribution Income", "page": 51, "columns": ["Label", "2025", "2024"]},
+    {"name": "Contributions Receivable", "page": 52, "columns": ["Label", "2025", "2024"]},
+    {"name": "Other Receivables", "page": 53, "columns": ["Label", "2025", "2024"]},
+    {"name": "Trust Fund Pool Allocation", "page": 54, "columns": ["Types of financial instruments", "2025", "2024"]},
+    {"name": "Trust Fund Fair Value", "pages": [56], "columns": ["Instrument", "Level 1", "Level 2", "Level 3", "Total"]},
+    {"name": "Provident Fund Investments", "page": 58, "columns": ["Instrument", "Level 1", "Level 2", "Level 3", "Total"]},
+    {"name": "FX Exposures", "page": 62, "columns": ["Currency", "Net FX Exposure 2025", "Hedges 2025", "% Hedge Ratio 2025", "Net FX Exposure 2024", "Hedges 2024", "% Hedge Ratio 2024"]},
+    {"name": "Exchange Rates", "page": 62, "columns": ["Currency", "2025", "2024", "% Fluctuation", "Average FX 2025", "Average FX 2024"]},
+    {"name": "FX Accounting Results", "page": 65, "columns": ["Currency", "Before Derivative 2025", "After Derivative 2025", "Before Derivative 2024", "After Derivative 2024"]},
+    {"name": "Financial Income", "page": 65, "columns": ["Label", "2025", "2024"]},
+    {"name": "Trust Fund Gains", "page": 66, "columns": ["Label", "Realized", "Unrealized", "Total"]},
+    {"name": "Operating Expenses", "page": 67, "columns": ["Label", "2025", "2024"]},
+    {"name": "Employee Benefit Liabilities", "page": 68, "columns": ["Label", "2025", "2024"]},
+    {"name": "Other Current Liabilities", "page": 69, "columns": ["Label", "2025", "2024"]},
+    {"name": "Key Management Remuneration", "page": 70, "columns": ["Remuneration category", "2025", "2024"]},
+    {"name": "Contingent Liability by Category", "page": 46, "columns": ["Label", "2025", "2024"]},
+    {"name": "Contingent Liability by Region", "page": 46, "columns": ["Region", "2025", "2024"]},
+    {"name": "Financial Instruments Classification 2025", "page": 44, "columns": ["Label", "Notes", "Mandatorily at FVTPL", "At Amortized Cost"]},
+    {"name": "Discounting Long-term Positions", "page": 66, "columns": ["By financial position", "2025", "2024"]},
+    {"name": "Actuarial Valuation", "page": 68, "columns": ["Change in benefit obligation", "2025", "2024"]},
+    {"name": "Donor Activities Summary", "page": 50, "columns": ["Year", "Opening contributions receivable", "Donor contributions per statement of income", "Discounting", "Contributions received per statement of cash flow", "Foreign exchange fluctuation", "Contributions receivable on statement of financial position"]}
+  ],
+  "created": "2026-06-30"
+}

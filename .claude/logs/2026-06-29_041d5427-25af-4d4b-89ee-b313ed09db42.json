@@ -1,0 +1,149 @@
+{
+  "sessionId": "041d5427-25af-4d4b-89ee-b313ed09db42",
+  "date": "2026-06-29",
+  "startedAt": "2026-06-29T15:12:37.047Z",
+  "actions": [
+    {
+      "timestamp": "2026-06-29T15:12:37.047Z",
+      "phase": "PostToolUse",
+      "tool": "Glob",
+      "input": {
+        "pattern": "**/*",
+        "path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:53:44.419Z",
+      "phase": "PreToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract data from PDF 1",
+        "prompt": "Extract all structured data from this PDF and return it as JSON.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\archive_2022-annual-financial_report_en_Archive.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: archive_2022-annual-financial_report_en_Archive.pdf\n\nReturn a JSON object where keys are sheet names and values are arrays of row objects. Save the schema to cache if this is a new format.",
+        "subagent_type": "pdf-extractor"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T15:53:44.843Z",
+      "phase": "PostToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract data from PDF 1",
+        "prompt": "Extract all structured data from this PDF and return it as JSON.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\archive_2022-annual-financial_report_en_Archive.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: archive_2022-annual-financial_report_en_Archive.pdf\n\nReturn a JSON object where keys are sheet names and values are arrays of row objects. Save the schema to cache if this is a new format.",
+        "subagent_type": "pdf-extractor"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:53:49.225Z",
+      "phase": "PreToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract data from PDF 2",
+        "prompt": "Extract all structured data from this PDF and return it as JSON.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\FINAL Annual Report_2025.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: FINAL Annual Report_2025.pdf\n\nReturn a JSON object where keys are sheet names and values are arrays of row objects. Save the schema to cache if this is a new format.",
+        "subagent_type": "pdf-extractor"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T15:53:49.594Z",
+      "phase": "PostToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract data from PDF 2",
+        "prompt": "Extract all structured data from this PDF and return it as JSON.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\FINAL Annual Report_2025.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: FINAL Annual Report_2025.pdf\n\nReturn a JSON object where keys are sheet names and values are arrays of row objects. Save the schema to cache if this is a new format.",
+        "subagent_type": "pdf-extractor"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:53:50.123Z",
+      "phase": "PostToolUse",
+      "tool": "Glob",
+      "input": {
+        "pattern": "*.json",
+        "path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:53:53.906Z",
+      "phase": "PostToolUse",
+      "tool": "Glob",
+      "input": {
+        "pattern": "*.json",
+        "path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:54:37.593Z",
+      "phase": "PreToolUse",
+      "tool": "Write",
+      "input": {
+        "file_path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\pdf_solutions_annual_report.json",
+        "content": "{\n  \"source_format\": \"PDF Solutions Inc Annual Report Form 10-K\",\n  \"template_name\": \"pdf_solutions_annual_report\",\n  \"fingerprint\": {\n    \"title\": \"PDF Solutions\",\n    \"key_headings\": [\n      \"Revenues Costs of Revenues and Gross Margin\",\n      \"Consolidated Balance Sheets\",\n      \"Consolidated Statements of Operations and Comprehensive Income Loss\",\n      \"Consolidated Statements of Cash Flows\",\n      \"Management Discussion and Analysis of Financial Condition and Results of Operations\"\n    ],\n    \"first_table_columns\": [\"Platform\", \"Volume-based\", \"Total revenues\", \"2025\", \"2024\", \"2023\"]\n  },\n  \"pages\": [41, 42, 43, 44, 45, 46, 47, 50, 52, 53, 54, 55, 56, 57, 64, 67, 68, 69, 70, 74, 75, 79, 80],\n  \"skip_prefixes\": [\"See Accompanying Notes\", \"Continued on next page\", \"See Note\", \"* represents less than\"],\n  \"sheets\": [\n    {\"name\": \"Income Statement\", \"page\": 53, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Balance Sheet\", \"page\": 52, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Cash Flow Statement\", \"page\": 55, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Revenue by Category\", \"page\": 41, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Operating Expenses\", \"page\": 42, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Revenue Reclassification\", \"page\": 40, \"columns\": [\"Label\", \"Previously Reported 2024\", \"Reclassification 2024\", \"Current 2024\", \"Previously Reported 2023\", \"Reclassification 2023\", \"Current 2023\"]},\n    {\"name\": \"Cash Flow Summary\", \"page\": 46, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Contractual Obligations\", \"page\": 47, \"columns\": [\"Label\", \"2026\", \"2027\", \"2028\", \"2029\", \"2030\", \"2031+\", \"Total\"]},\n    {\"name\": \"Revenue by Geography\", \"page\": 64, \"columns\": [\"Region\", \"Revenue 2025\", \"Pct 2025\", \"Revenue 2024\", \"Pct 2024\", \"Revenue 2023\", \"Pct 2023\"]},\n    {\"name\": \"Recurring vs Upfront Revenue\", \"page\": 64, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Property and Equipment\", \"page\": 67, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Intangible Assets\", \"page\": 68, \"columns\": [\"Label\", \"Amortization Period\", \"Gross 2025\", \"Accum Amort 2025\", \"Net 2025\", \"Gross 2024\", \"Accum Amort 2024\", \"Net 2024\"]},\n    {\"name\": \"Future Amortization\", \"page\": 68, \"columns\": [\"Year\", \"Amount\"]},\n    {\"name\": \"Debt Schedule\", \"page\": 70, \"columns\": [\"Label\", \"Amount\"]},\n    {\"name\": \"Debt Future Payments\", \"page\": 71, \"columns\": [\"Year\", \"Amount\"]},\n    {\"name\": \"Stock Compensation Expense\", \"page\": 74, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Customer Concentration Revenue\", \"page\": 80, \"columns\": [\"Customer\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Customer Concentration AR\", \"page\": 80, \"columns\": [\"Customer\", \"2025\", \"2024\"]},\n    {\"name\": \"Long-lived Assets by Geography\", \"page\": 80, \"columns\": [\"Region\", \"2025\", \"2024\"]},\n    {\"name\": \"Income Tax Expense\", \"page\": 75, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"EPS\", \"page\": 79, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Goodwill Rollforward\", \"page\": 68, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Allowance for Credit Losses\", \"page\": 59, \"columns\": [\"Year\", \"Balance Beginning\", \"Charged to Expense\", \"Deductions\", \"Balance End\"]},\n    {\"name\": \"Deferred Revenue\", \"page\": 66, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"RSU Activity\", \"page\": 74, \"columns\": [\"Label\", \"Shares (thousands)\", \"Weighted Avg Grant Date Fair Value\"]},\n    {\"name\": \"SecureWise Acquisition\", \"page\": 82, \"columns\": [\"Label\", \"Amount\", \"Amortization Period\"]},\n    {\"name\": \"Key Financial Highlights\", \"page\": 3, \"columns\": [\"Metric\", \"Value\"]}\n  ],\n  \"created\": \"2026-06-29\"\n}\n"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T15:54:38.183Z",
+      "phase": "PostToolUse",
+      "tool": "Write",
+      "input": {
+        "file_path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\pdf_solutions_annual_report.json",
+        "content": "{\n  \"source_format\": \"PDF Solutions Inc Annual Report Form 10-K\",\n  \"template_name\": \"pdf_solutions_annual_report\",\n  \"fingerprint\": {\n    \"title\": \"PDF Solutions\",\n    \"key_headings\": [\n      \"Revenues Costs of Revenues and Gross Margin\",\n      \"Consolidated Balance Sheets\",\n      \"Consolidated Statements of Operations and Comprehensive Income Loss\",\n      \"Consolidated Statements of Cash Flows\",\n      \"Management Discussion and Analysis of Financial Condition and Results of Operations\"\n    ],\n    \"first_table_columns\": [\"Platform\", \"Volume-based\", \"Total revenues\", \"2025\", \"2024\", \"2023\"]\n  },\n  \"pages\": [41, 42, 43, 44, 45, 46, 47, 50, 52, 53, 54, 55, 56, 57, 64, 67, 68, 69, 70, 74, 75, 79, 80],\n  \"skip_prefixes\": [\"See Accompanying Notes\", \"Continued on next page\", \"See Note\", \"* represents less than\"],\n  \"sheets\": [\n    {\"name\": \"Income Statement\", \"page\": 53, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Balance Sheet\", \"page\": 52, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Cash Flow Statement\", \"page\": 55, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Revenue by Category\", \"page\": 41, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Operating Expenses\", \"page\": 42, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Revenue Reclassification\", \"page\": 40, \"columns\": [\"Label\", \"Previously Reported 2024\", \"Reclassification 2024\", \"Current 2024\", \"Previously Reported 2023\", \"Reclassification 2023\", \"Current 2023\"]},\n    {\"name\": \"Cash Flow Summary\", \"page\": 46, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Contractual Obligations\", \"page\": 47, \"columns\": [\"Label\", \"2026\", \"2027\", \"2028\", \"2029\", \"2030\", \"2031+\", \"Total\"]},\n    {\"name\": \"Revenue by Geography\", \"page\": 64, \"columns\": [\"Region\", \"Revenue 2025\", \"Pct 2025\", \"Revenue 2024\", \"Pct 2024\", \"Revenue 2023\", \"Pct 2023\"]},\n    {\"name\": \"Recurring vs Upfront Revenue\", \"page\": 64, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Property and Equipment\", \"page\": 67, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Intangible Assets\", \"page\": 68, \"columns\": [\"Label\", \"Amortization Period\", \"Gross 2025\", \"Accum Amort 2025\", \"Net 2025\", \"Gross 2024\", \"Accum Amort 2024\", \"Net 2024\"]},\n    {\"name\": \"Future Amortization\", \"page\": 68, \"columns\": [\"Year\", \"Amount\"]},\n    {\"name\": \"Debt Schedule\", \"page\": 70, \"columns\": [\"Label\", \"Amount\"]},\n    {\"name\": \"Debt Future Payments\", \"page\": 71, \"columns\": [\"Year\", \"Amount\"]},\n    {\"name\": \"Stock Compensation Expense\", \"page\": 74, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Customer Concentration Revenue\", \"page\": 80, \"columns\": [\"Customer\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Customer Concentration AR\", \"page\": 80, \"columns\": [\"Customer\", \"2025\", \"2024\"]},\n    {\"name\": \"Long-lived Assets by Geography\", \"page\": 80, \"columns\": [\"Region\", \"2025\", \"2024\"]},\n    {\"name\": \"Income Tax Expense\", \"page\": 75, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"EPS\", \"page\": 79, \"columns\": [\"Label\", \"2025\", \"2024\", \"2023\"]},\n    {\"name\": \"Goodwill Rollforward\", \"page\": 68, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"Allowance for Credit Losses\", \"page\": 59, \"columns\": [\"Year\", \"Balance Beginning\", \"Charged to Expense\", \"Deductions\", \"Balance End\"]},\n    {\"name\": \"Deferred Revenue\", \"page\": 66, \"columns\": [\"Label\", \"2025\", \"2024\"]},\n    {\"name\": \"RSU Activity\", \"page\": 74, \"columns\": [\"Label\", \"Shares (thousands)\", \"Weighted Avg Grant Date Fair Value\"]},\n    {\"name\": \"SecureWise Acquisition\", \"page\": 82, \"columns\": [\"Label\", \"Amount\", \"Amortization Period\"]},\n    {\"name\": \"Key Financial Highlights\", \"page\": 3, \"columns\": [\"Metric\", \"Value\"]}\n  ],\n  \"created\": \"2026-06-29\"\n}\n"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T15:54:41.482Z",
+      "phase": "PreToolUse",
+      "tool": "Write",
+      "input": {
+        "file_path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\global_fund_annual_financial_report.json",
+        "content": "{\n  \"source_format\": \"The Global Fund Annual Financial Report\",\n  \"template_name\": \"global_fund_annual_financial_report\",\n  \"fingerprint\": {\n    \"title\": \"The Global Fund\",\n    \"key_headings\": [\n      \"Overview: Financial Results\",\n      \"Statement of activity\",\n      \"Statement of financial position\",\n      \"Statement of cash flows\",\n      \"2022 Financial Performance\"\n    ],\n    \"first_table_columns\": [\n      \"Key Financial Results\",\n      \"Management reporting (unaudited)\",\n      \"Annual Financial Report\",\n      \"Variance\",\n      \"Explanation\"\n    ]\n  },\n  \"pages\": [6, 7, 22, 24, 25, 26, 27, 29, 37, 38, 39, 40, 46, 47, 48, 49, 51, 52, 53, 54, 56, 57, 58, 62, 65, 66, 67, 68, 69, 70, 71, 72],\n  \"skip_prefixes\": [\n    \"Annual Financial Report 2022\",\n    \"The Global Fund/\",\n    \"Cover:\",\n    \"1 All amounts\",\n    \"* \",\n    \"© 2023 KPMG\"\n  ],\n  \"sheets\": [\n    {\"name\": \"Key Financial Results\", \"page\": 6, \"columns\": [\"Label\", \"Ref\", \"Management Reporting (unaudited)\", \"Annual Financial Report\", \"Variance\", \"Explanation\"]},\n    {\"name\": \"Statement of Activity\", \"page\": 7, \"columns\": [\"Label\", \"Ref\", \"2022\", \"2021\", \"2020\", \"Total\"]},\n    {\"name\": \"Statement of Financial Position\", \"page\": 38, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Cash Flows\", \"page\": 39, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Income\", \"page\": 37, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Changes in Funds\", \"page\": 40, \"columns\": [\"Label\", \"Foundation Capital\", \"Temporarily Restricted Funds\", \"Unrestricted Funds\", \"Remeasurements\", \"Total\"]},\n    {\"name\": \"Operating Costs vs Budget\", \"page\": 22, \"columns\": [\"Label\", \"YTD December Actuals\", \"YTD December Revised Budget\", \"Variance abs\", \"Variance %\"]},\n    {\"name\": \"C19RM Operating Costs\", \"page\": 24, \"columns\": [\"Label\", \"YTD December 2022 Actuals\", \"ITD Actuals 2021-2022\"]},\n    {\"name\": \"Pledges and Contributions\", \"page\": 25, \"columns\": [\"Donors\", \"Currency\", \"2020-2022 Total Pledges\", \"2020-2022 Contributions Received\", \"2023-2025 Total Pledges\", \"2023-2025 Contributions Received\"]},\n    {\"name\": \"Grant Expenditure\", \"page\": 48, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contingent Liability\", \"page\": 47, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Grants Payable\", \"page\": 49, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contributions Receivable\", \"page\": 52, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Other Receivables\", \"page\": 53, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contribution Income by Category\", \"page\": 51, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Trust Fund Assets\", \"page\": 54, \"columns\": [\"Types of financial instruments\", \"2022 %\", \"2021 %\"]},\n    {\"name\": \"Provident Fund Investments\", \"page\": 58, \"columns\": [\"Asset Class\", \"Level 1\", \"Level 2\", \"Level 3\", \"Total\"]},\n    {\"name\": \"FX Exposures by Currency\", \"page\": 62, \"columns\": [\"Currency\", \"2022 Net FX Exposure\", \"2022 Hedges\", \"2022 % Hedge\", \"2021 Net FX Exposure\", \"2021 Hedges\", \"2021 % Hedge\"]},\n    {\"name\": \"FX Rates\", \"page\": 62, \"columns\": [\"Currency\", \"2022 Rate\", \"2021 Rate\", \"% Fluctuation\", \"2022 Average FX\", \"2021 Average FX\"]},\n    {\"name\": \"FX Accounting by Currency\", \"page\": 65, \"columns\": [\"Currency\", \"2022 Before Derivative\", \"2022 After Derivative\", \"2021 Before Derivative\", \"2021 After Derivative\"]},\n    {\"name\": \"Financial Income\", \"page\": 65, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Operating Expenses by Category\", \"page\": 67, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Tangible and Intangible Assets\", \"page\": 68, \"columns\": [\"Asset Category\", \"Net Assets 01 Jan 2022\", \"Additions\", \"Depreciation\", \"Net Asset Value 31 Dec 2022\"]},\n    {\"name\": \"Employee Benefit Obligation\", \"page\": 69, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Pension Cost Components\", \"page\": 70, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Other Current Liabilities\", \"page\": 71, \"columns\": [\"Label\", \"Note\", \"2022\", \"2021\"]},\n    {\"name\": \"Key Management Remuneration\", \"page\": 72, \"columns\": [\"Remuneration Category\", \"2022\", \"2021\"]}\n  ],\n  \"created\": \"2026-06-29\"\n}\n"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T15:54:42.032Z",
+      "phase": "PostToolUse",
+      "tool": "Write",
+      "input": {
+        "file_path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\global_fund_annual_financial_report.json",
+        "content": "{\n  \"source_format\": \"The Global Fund Annual Financial Report\",\n  \"template_name\": \"global_fund_annual_financial_report\",\n  \"fingerprint\": {\n    \"title\": \"The Global Fund\",\n    \"key_headings\": [\n      \"Overview: Financial Results\",\n      \"Statement of activity\",\n      \"Statement of financial position\",\n      \"Statement of cash flows\",\n      \"2022 Financial Performance\"\n    ],\n    \"first_table_columns\": [\n      \"Key Financial Results\",\n      \"Management reporting (unaudited)\",\n      \"Annual Financial Report\",\n      \"Variance\",\n      \"Explanation\"\n    ]\n  },\n  \"pages\": [6, 7, 22, 24, 25, 26, 27, 29, 37, 38, 39, 40, 46, 47, 48, 49, 51, 52, 53, 54, 56, 57, 58, 62, 65, 66, 67, 68, 69, 70, 71, 72],\n  \"skip_prefixes\": [\n    \"Annual Financial Report 2022\",\n    \"The Global Fund/\",\n    \"Cover:\",\n    \"1 All amounts\",\n    \"* \",\n    \"© 2023 KPMG\"\n  ],\n  \"sheets\": [\n    {\"name\": \"Key Financial Results\", \"page\": 6, \"columns\": [\"Label\", \"Ref\", \"Management Reporting (unaudited)\", \"Annual Financial Report\", \"Variance\", \"Explanation\"]},\n    {\"name\": \"Statement of Activity\", \"page\": 7, \"columns\": [\"Label\", \"Ref\", \"2022\", \"2021\", \"2020\", \"Total\"]},\n    {\"name\": \"Statement of Financial Position\", \"page\": 38, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Cash Flows\", \"page\": 39, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Income\", \"page\": 37, \"columns\": [\"Label\", \"Notes\", \"2022\", \"2021\"]},\n    {\"name\": \"Statement of Changes in Funds\", \"page\": 40, \"columns\": [\"Label\", \"Foundation Capital\", \"Temporarily Restricted Funds\", \"Unrestricted Funds\", \"Remeasurements\", \"Total\"]},\n    {\"name\": \"Operating Costs vs Budget\", \"page\": 22, \"columns\": [\"Label\", \"YTD December Actuals\", \"YTD December Revised Budget\", \"Variance abs\", \"Variance %\"]},\n    {\"name\": \"C19RM Operating Costs\", \"page\": 24, \"columns\": [\"Label\", \"YTD December 2022 Actuals\", \"ITD Actuals 2021-2022\"]},\n    {\"name\": \"Pledges and Contributions\", \"page\": 25, \"columns\": [\"Donors\", \"Currency\", \"2020-2022 Total Pledges\", \"2020-2022 Contributions Received\", \"2023-2025 Total Pledges\", \"2023-2025 Contributions Received\"]},\n    {\"name\": \"Grant Expenditure\", \"page\": 48, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contingent Liability\", \"page\": 47, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Grants Payable\", \"page\": 49, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contributions Receivable\", \"page\": 52, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Other Receivables\", \"page\": 53, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Contribution Income by Category\", \"page\": 51, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Trust Fund Assets\", \"page\": 54, \"columns\": [\"Types of financial instruments\", \"2022 %\", \"2021 %\"]},\n    {\"name\": \"Provident Fund Investments\", \"page\": 58, \"columns\": [\"Asset Class\", \"Level 1\", \"Level 2\", \"Level 3\", \"Total\"]},\n    {\"name\": \"FX Exposures by Currency\", \"page\": 62, \"columns\": [\"Currency\", \"2022 Net FX Exposure\", \"2022 Hedges\", \"2022 % Hedge\", \"2021 Net FX Exposure\", \"2021 Hedges\", \"2021 % Hedge\"]},\n    {\"name\": \"FX Rates\", \"page\": 62, \"columns\": [\"Currency\", \"2022 Rate\", \"2021 Rate\", \"% Fluctuation\", \"2022 Average FX\", \"2021 Average FX\"]},\n    {\"name\": \"FX Accounting by Currency\", \"page\": 65, \"columns\": [\"Currency\", \"2022 Before Derivative\", \"2022 After Derivative\", \"2021 Before Derivative\", \"2021 After Derivative\"]},\n    {\"name\": \"Financial Income\", \"page\": 65, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Operating Expenses by Category\", \"page\": 67, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Tangible and Intangible Assets\", \"page\": 68, \"columns\": [\"Asset Category\", \"Net Assets 01 Jan 2022\", \"Additions\", \"Depreciation\", \"Net Asset Value 31 Dec 2022\"]},\n    {\"name\": \"Employee Benefit Obligation\", \"page\": 69, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Pension Cost Components\", \"page\": 70, \"columns\": [\"Label\", \"2022\", \"2021\"]},\n    {\"name\": \"Other Current Liabilities\", \"page\": 71, \"columns\": [\"Label\", \"Note\", \"2022\", \"2021\"]},\n    {\"name\": \"Key Management Remuneration\", \"page\": 72, \"columns\": [\"Remuneration Category\", \"2022\", \"2021\"]}\n  ],\n  \"created\": \"2026-06-29\"\n}\n"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T17:00:05.648Z",
+      "phase": "PreToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract 2022 annual report PDF to Excel",
+        "prompt": "Extract all structured data from this PDF and complete the full pipeline.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\archive_2022-annual-financial_report_en_Archive.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: archive_2022-annual-financial_report_en_Archive.pdf\n- outDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\out\n- projectRoot: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\n\nSteps to complete:\n1. Read the PDF and extract all structured data (tables, financial statements, etc.)\n2. Return extracted data as JSON object where keys = sheet names, values = arrays of row objects\n3. Save the JSON to a temp file in the scratchpad\n4. Run: python write_excel.py \"<json_temp_path>\" \"out\\archive_2022-annual-financial_report_en_Archive.xlsx\"\n5. Run: python archive_pdf.py \"input\\archive_2022-annual-financial_report_en_Archive.pdf\"\n6. Run: python log_token.py \"archive_2022-annual-financial_report_en_Archive.pdf\" \"new\" <pages_read> <rows_extracted> <estimated_tokens>\n\nA schema cache file may already exist in cache/ — check for global_fund_annual_financial_report.json and use it if it matches this PDF's format to save tokens.",
+        "subagent_type": "pdf-extractor"
+      }
+    },
+    {
+      "timestamp": "2026-06-29T17:00:06.021Z",
+      "phase": "PostToolUse",
+      "tool": "Agent",
+      "input": {
+        "description": "Extract 2022 annual report PDF to Excel",
+        "prompt": "Extract all structured data from this PDF and complete the full pipeline.\n\n- pdfPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\input\\archive_2022-annual-financial_report_en_Archive.pdf\n- cacheDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\n- tokenLogPath: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache\\token_log.json\n- pdfName: archive_2022-annual-financial_report_en_Archive.pdf\n- outDir: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\out\n- projectRoot: c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\n\nSteps to complete:\n1. Read the PDF and extract all structured data (tables, financial statements, etc.)\n2. Return extracted data as JSON object where keys = sheet names, values = arrays of row objects\n3. Save the JSON to a temp file in the scratchpad\n4. Run: python write_excel.py \"<json_temp_path>\" \"out\\archive_2022-annual-financial_report_en_Archive.xlsx\"\n5. Run: python archive_pdf.py \"input\\archive_2022-annual-financial_report_en_Archive.pdf\"\n6. Run: python log_token.py \"archive_2022-annual-financial_report_en_Archive.pdf\" \"new\" <pages_read> <rows_extracted> <estimated_tokens>\n\nA schema cache file may already exist in cache/ — check for global_fund_annual_financial_report.json and use it if it matches this PDF's format to save tokens.",
+        "subagent_type": "pdf-extractor"
+      },
+      "output": "[object Object]"
+    },
+    {
+      "timestamp": "2026-06-29T17:00:10.884Z",
+      "phase": "PostToolUse",
+      "tool": "Glob",
+      "input": {
+        "pattern": "*.json",
+        "path": "c:\\Users\\divya.v\\OneDrive - zucisystems.com\\Desktop\\Claude_Docs\\Claude-document-extraction-divya\\pdf-to-excel\\cache"
+      },
+      "output": "[object Object]"
+    }
+  ],
+  "updatedAt": "2026-06-29T17:00:10.884Z"
+}

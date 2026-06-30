@@ -1,0 +1,41 @@
+{
+  "source_format": "PDF Solutions Annual Report Form 10-K",
+  "template_name": "pdf_solutions_annual_report",
+  "fingerprint": {
+    "title": "PDF Solutions, Inc.",
+    "key_headings": [
+      "Revenues, Costs of Revenues, and Gross Margin",
+      "Consolidated Balance Sheets",
+      "Consolidated Statements of Comprehensive Income (Loss)",
+      "Consolidated Statements of Cash Flows",
+      "Consolidated Statements of Stockholders' Equity"
+    ],
+    "first_table_columns": ["Label", "2024", "2023", "2022"]
+  },
+  "pages": [44, 46, 47, 52, 53, 54, 55, 56, 67, 68, 69, 74, 76, 77, 78, 80],
+  "skip_prefixes": ["PDF SOLUTIONS, INC.", "See Accompanying Notes", "(in thousands)", "* represents less than"],
+  "sheets": [
+    {"name": "Income Statement", "page": 53, "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "Balance Sheet", "page": 52, "columns": ["Label", "2024", "2023"]},
+    {"name": "Cash Flows", "pages": [55, 56], "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "Stockholders Equity", "page": 54, "columns": ["Label", "Shares", "Amount", "Additional Paid-In Capital", "Treasury Shares", "Treasury Amount", "Accumulated Deficit", "AOCI", "Total Equity"]},
+    {"name": "Revenue by Segment", "page": 44, "columns": ["Label", "2024", "2023", "2022", "$ Change 2023 to 2024", "% Change 2023 to 2024"]},
+    {"name": "Operating Expenses", "page": 44, "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "Cash Flows Summary", "page": 46, "columns": ["Label", "2024", "2023", "$ Change"]},
+    {"name": "Contractual Obligations", "page": 47, "columns": ["Label", "2025", "2026", "2027", "2028", "2029", "Total"]},
+    {"name": "Property and Equipment", "page": 67, "columns": ["Label", "2024", "2023"]},
+    {"name": "Accrued Liabilities", "page": 68, "columns": ["Label", "2024", "2023"]},
+    {"name": "Goodwill Rollforward", "page": 68, "columns": ["Label", "2024", "2023"]},
+    {"name": "Intangible Assets", "page": 68, "columns": ["Label", "Amortization Period", "Gross 2024", "Accumulated Amort 2024", "Net 2024", "Gross 2023", "Accumulated Amort 2023", "Net 2023"]},
+    {"name": "Revenue by Geography", "page": 80, "columns": ["Region", "Revenue 2024", "Pct 2024", "Revenue 2023", "Pct 2023", "Revenue 2022", "Pct 2022"]},
+    {"name": "Customer Concentration Revenue", "page": 79, "columns": ["Customer", "2024", "2023", "2022"]},
+    {"name": "Stock Compensation Expense", "page": 74, "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "Income Tax Expense", "page": 76, "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "EPS Reconciliation", "page": 78, "columns": ["Label", "2024", "2023", "2022"]},
+    {"name": "Deferred Revenue", "page": 69, "columns": ["Label", "2024", "2023"]},
+    {"name": "Contract Assets", "page": 69, "columns": ["Label", "2024", "2023"]},
+    {"name": "Sales Commission Costs", "page": 69, "columns": ["Label", "2024", "2023"]},
+    {"name": "Stock Performance", "page": 34, "columns": ["Year", "PDF Solutions", "NASDAQ Composite", "S&P 600 IT"]}
+  ],
+  "created": "2026-06-30"
+}
